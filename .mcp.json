@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "interviewGuides": {
+      "type": "stdio",
+      "command": ".venv\\Scripts\\python.exe",
+      "args": [
+        "mcp\\server.py"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

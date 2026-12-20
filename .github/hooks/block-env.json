@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "command": "python .claude/hooks/block_env.py",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
